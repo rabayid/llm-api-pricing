@@ -5,13 +5,14 @@
   "homepage": "https://rabayid.com/",
   "human_page": "https://rabayid.com/",
   "machine_page": "https://rabayid.com/data/pricing.json",
-  "prices_verified": "October 2026",
-  "generated": "2026-10-10",
+  "prices_verified": "October 2026; Anti-Refusal only: 2026-12-23 JST",
+  "generated": "2026-12-23",
   "currency": "USD",
   "unit": "per 1,000,000 tokens",
-  "model_count": 28,
+  "model_count": 30,
   "providers": [
     "Anthropic",
+    "Anti-Refusal",
     "DeepSeek",
     "Google",
     "OpenAI",
@@ -19,6 +20,7 @@
   ],
   "provider_pricing_urls": {
     "Anthropic": "https://platform.claude.com/docs/en/about-claude/pricing",
+    "Anti-Refusal": "https://antirefusal.com/en/pricing",
     "DeepSeek": "https://api-docs.deepseek.com/quick_start/pricing",
     "Google": "https://ai.google.dev/gemini-api/docs/pricing",
     "OpenAI": "https://platform.openai.com/docs/pricing",
@@ -627,6 +629,38 @@
       "promotional": false,
       "note": "Open weights. Peak rates; off-peak is half. No batch tier.",
       "pricing_url": "https://api-docs.deepseek.com/quick_start/pricing"
+    },
+    {
+      "id": "deepseek-v4.1-flash-uncensored",
+      "name": "DeepSeek V4.1 Flash 1214 Abliterated",
+      "provider": "Anti-Refusal",
+      "context_window_tokens": 1048576,
+      "usd_per_million_tokens": {
+        "input": 0.075,
+        "cached_input": 0.075,
+        "cache_write": null,
+        "output": 0.37
+      },
+      "supports_batch_api": false,
+      "promotional": false,
+      "note": "Text Chat Completions only. Cached input costs the same as fresh input. Reasoning counts as output. USD 0.000002 minimum and rounding step per request. Prepaid individual accounts; limits apply. The AI provider may use partners at peak times. It requires zero retention for this variant.",
+      "pricing_url": "https://antirefusal.com/en/pricing"
+    },
+    {
+      "id": "deepseek-v4.1-flash-1214",
+      "name": "DeepSeek V4.1 Flash 1214",
+      "provider": "Anti-Refusal",
+      "context_window_tokens": 1048576,
+      "usd_per_million_tokens": {
+        "input": 0.075,
+        "cached_input": 0.075,
+        "cache_write": null,
+        "output": 0.37
+      },
+      "supports_batch_api": false,
+      "promotional": false,
+      "note": "Text Chat Completions only. Cached input costs the same as fresh input. Reasoning counts as output. USD 0.000002 minimum and rounding step per request. Prepaid individual accounts; limits apply. A partner of the AI provider processes every request and may retain conversations.",
+      "pricing_url": "https://antirefusal.com/en/pricing"
     }
   ]
 }
